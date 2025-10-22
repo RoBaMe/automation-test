@@ -1,0 +1,23 @@
+.dtrp {
+  display: grid;
+  gap: 12px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.time-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.time-field {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}

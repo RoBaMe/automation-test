@@ -1,0 +1,28 @@
+<div class="dtrp">
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Date range</mat-label>
+    <mat-date-range-input [rangePicker]="picker" [formGroup]="dateGroup">
+      <input matStartDate formControlName="startDate" placeholder="Start date" />
+      <input matEndDate formControlName="endDate" placeholder="End date" />
+    </mat-date-range-input>
+    <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+    <mat-date-range-picker #picker></mat-date-range-picker>
+  </mat-form-field>
+
+  <div class="time-fields">
+    <mat-form-field appearance="outline" class="time-field">
+      <mat-label>Start time</mat-label>
+      <input matInput type="time" step="60" [value]="startTime" (input)="onStartTimeInput($event)" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="time-field">
+      <mat-label>End time</mat-label>
+      <input matInput type="time" step="60" [value]="endTime" (input)="onEndTimeInput($event)" />
+    </mat-form-field>
+  </div>
+
+  <div class="actions">
+    <button mat-stroked-button color="primary" (click)="emitValue()">Apply</button>
+    <button mat-button (click)="clear()">Clear</button>
+  </div>
+</div>
